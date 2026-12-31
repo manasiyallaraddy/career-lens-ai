@@ -1,0 +1,10 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Dependencies
+node_modules/
